@@ -21,3 +21,7 @@
 - Елена Польская на главной — https://implantdent-nk.ru/nashivrachi
 
 В img/studio лежат портреты после обработки в imagegen. Исходные фотографии сохранены в img/team.
+
+## Логотип
+
+Логотип с сайта клиники — http://radentstom.ru/
