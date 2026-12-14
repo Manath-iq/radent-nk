@@ -1,0 +1,15 @@
+# РаДент · Нижнекамск
+
+Закрытый демонстрационный проект на основе Manath-iq/stomatologiya, версия 08539f2. Откройте index.html или запустите python3 -m http.server.
+
+Контакты и блоки страницы находятся в index.html, подбор услуг, врачи и пересказы отзывов в js/clinic.js. Выбор остаётся в браузере. Звонок открывает телефон с номером клиники.
+
+Перед публикацией согласовать сведения, цены, реквизиты, лицензии и изображения с клиникой. На первом экране и в отзывах иллюстрации из шаблона. Показаны отдельные специалисты и направления. Индексация отключена.
+
+## Источники
+
+- https://www.radentstom.ru/about/kontakty/
+- https://radentstom.ru/
+- https://www.radentstom.ru/about/spetsialisty/
+- https://radentstom.ru/prices/stoimost-uslug/
+- https://prodoctorov.ru/nizhnekamsk/lpu/61095-radent/
