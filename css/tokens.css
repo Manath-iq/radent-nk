@@ -13,22 +13,28 @@
 
 :root {
   /* --- Палитра ------------------------------------------- */
-  --bg:          #f0efec;
+  --brand:       #30465f;
+  --panel:       #273f5a;
+  --glow:        #385c73;
+  --marker:      #23aa40;
+  --action:      #168037;
+  --on-panel:    #a3f1ae;
+  --bg:          #f4f7f6;
   --surface:     #ffffff;
-  --surface-2:   #e8e7e2;
-  --ink:         #192e50;
-  --ink-2:       #596574;
-  --ink-3:       #67717c;
-  --lime:        #b1d9ff;
-  --lime-deep:   #88c5ff;
+  --surface-2:   #e5efeb;
+  --ink:         #243b54;
+  --ink-2:       #485d6d;
+  --ink-3:       #546875;
+  --lime:        #a3f1ae;
+  --lime-deep:   #10652d;
   --line:        rgba(21, 38, 64, 0.08);
   --line-strong: rgba(21, 38, 64, 0.16);
 
   /* на тёмных плитах */
   --on-dark:     #ffffff;
-  --on-dark-2:   rgba(255, 255, 255, 0.56);
-  --on-dark-3:   rgba(255, 255, 255, 0.64);
-  --dark-line:   rgba(255, 255, 255, 0.12);
+  --on-dark-2:   rgba(255, 255, 255, 0.88);
+  --on-dark-3:   rgba(255, 255, 255, 0.86);
+  --dark-line:   rgba(255, 255, 255, 0.34);
 
   /* --- Типографика --------------------------------------- */
   --font: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;

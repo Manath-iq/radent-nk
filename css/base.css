@@ -168,8 +168,16 @@ button, input, select, textarea {
 .btn:hover  { transform: translateY(-1px); }
 .btn:active { transform: translateY(1px) scale(0.99); }
 
-.btn--lime  { --btn-bg: var(--lime); --btn-fg: var(--ink); }
+.btn--lime  { --btn-bg: var(--action); --btn-fg: white; }
 .btn--lime:hover { --btn-bg: var(--lime-deep); }
+
+.dark-slab .btn--lime, .sticky .btn--lime, #match .btn--lime {
+  --btn-bg: var(--on-panel);
+  --btn-fg: var(--ink);
+}
+:is(.dark-slab, .sticky, #match) .btn--lime:hover {
+  --btn-bg: #83e997;
+}
 
 .btn--ghost {
   --btn-bg: transparent;
@@ -232,7 +240,7 @@ button, input, select, textarea {
   box-shadow: var(--shadow-card);
 }
 .pill svg { width: 16px; height: 16px; flex: none; }
-.pill__dot { width: 8px; height: 8px; border-radius: var(--r-full); background: var(--lime); flex: none; }
+.pill__dot { width: 8px; height: 8px; border-radius: var(--r-full); background: var(--marker); flex: none; }
 
 /* --- Скролл-ревилы -------------------------------------- */
 
@@ -282,3 +290,5 @@ button, input, select, textarea {
 @media (prefers-reduced-motion: reduce) {
   .hero-in [data-in] { opacity: 1; transform: none; filter: none; }
 }
+
+.dark-slab .eyebrow .pill__dot { background:var(--lime); }
