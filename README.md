@@ -19,3 +19,5 @@
 - Лира Садыкова, Наргиза Гусманова, Гульгуна Сулейманова, Антон Сизов и Елена Польская — http://radentstom.ru/about/spetsialisty/
 - Екатерина Краснова — https://yandex.ru/medicine/doctor/krasnova-fedonina_yekaterina_ipBsCuGacUkFu
 - Елена Польская на главной — https://implantdent-nk.ru/nashivrachi
+
+В img/studio лежат портреты после обработки в imagegen. Исходные фотографии сохранены в img/team.

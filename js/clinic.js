@@ -174,7 +174,7 @@
   ]
   ].map(([id,name,role,year,keys,focus,education]) => {
     const [first,,last] = name.split(' ');
-    const portrait = `<img src="img/team/${id}.webp" alt="${name}" loading="lazy">`;
+    const portrait = `<img src="img/studio/${id}.webp" alt="${name}" loading="lazy">`;
     return {id,name,role,year,keys:keys.split(' '),focus,education,portrait,short:first+' '+last};
   });
   const forService = key => team.filter(person => person.keys.includes(key));

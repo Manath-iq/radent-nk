@@ -172,7 +172,3 @@ html.offline .map iframe,html.offline #show-map {display:none}
   .hero__media{max-width:310px;margin-top:12px;margin-bottom:0}
   .hero__media img{border-radius:48% 48% 0 0}
 }
-#team img[src$="/1.webp"],.profile img[src$="/1.webp"],#match img[src$="/1.webp"]{object-position:center 36%}
-#team .doc__photo img{filter:grayscale(1)}
-#team button:hover .doc__photo img,#team button:focus-visible .doc__photo img{filter:none}
-#team .doc__photo img[src$="/3.webp"]{object-position:center}
